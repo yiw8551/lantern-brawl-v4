@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Brawl — Rooftop Rumble</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #120e2e;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Arial Black", Arial, sans-serif;
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #120e2e;
+    cursor: pointer;
+  }
+  #hint {
+    color: rgba(255, 255, 255, 0.6);
+    font: 13px sans-serif;
+    text-align: center;
+    padding: 8px 0 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Lantern Brawl — an original two-player fighting game. P1: A/D move, W jump, S block, J/K/L strikes, U super. P2: arrows, , . / M. No network requests: all art and sound are generated in code.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
